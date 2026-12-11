@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wong Lok Hei | Sample Student Website</title>
+<title>Wong Lok Hei | Portfolio</title>
 <style>
   :root{
     --bg:#ffffff; --panel:#f6f8fa; --text:#1f2328; --muted:#59636e; --line:#d8dee4;
@@ -66,7 +66,7 @@
 </head>
 <body>
 
-<div class="sample">Sample website for ACCT3112 students. The person, employers and all <span class="ph">[bracketed]</span> numbers are fictional placeholders.</div>
+<div class="sample">Personal portfolio of Wong Lok Hei. Licensed data (BoardEx, Compustat, CRSP) are not included; only code and outputs are shared.</div>
 
 <nav><div class="wrap">
   <a class="brand" href="#top">Wong Lok Hei</a>
@@ -78,7 +78,7 @@
 </div></nav>
 
 <div class="layout" id="top">
-  <!-- 1. Photo + short profile (sidebar, like Minimal Mistakes) -->
+  <!-- 1. Photo + short profile (sidebar) -->
   <aside>
     <div class="avatar" aria-hidden="true">WL</div>
     <div>
@@ -88,8 +88,8 @@
     </div>
     <ul>
       <li><a href="#">Résumé (PDF)</a></li>
-      <li><a href="#">LinkedIn</a></li>
-      <li><a href="#">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/vincent-wong-911098262/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://github.com/wonglhv-cloud" target="_blank" rel="noopener">GitHub</a></li>
       <li><a href="#contact">Email</a></li>
     </ul>
   </aside>
@@ -98,15 +98,15 @@
     <!-- 2 + 3. Hero line and buttons -->
     <section>
       <h1>Hi, I'm Lok Hei.</h1>
-      <p class="lead">Final-year Accounting &amp; Finance student at HKU. I use R and SQL to turn financial data into clear answers for audit and investment decisions.</p>
+      <p class="lead">Final-year Accounting &amp; Finance student at HKU with internship experience in corporate advisory, real estate, and accounting. I use R, Python, Excel and Power BI to turn financial data into clear answers for advisory and investment decisions.</p>
       <ul class="targets">
-        <li>Audit &amp; Assurance</li>
+        <li>Corporate Advisory</li>
+        <li>Financial Modelling</li>
         <li>Data Analytics</li>
-        <li>Corporate Finance</li>
       </ul>
       <div class="btns">
         <a class="btn primary" href="#">Download Résumé (PDF)</a>
-        <a class="btn" href="#">LinkedIn</a>
+        <a class="btn" href="https://www.linkedin.com/in/vincent-wong-911098262/" target="_blank" rel="noopener">LinkedIn</a>
         <a class="btn" href="#contact">Email Me</a>
       </div>
     </section>
@@ -115,16 +115,24 @@
     <section id="experience">
       <h3 class="sec">Experience</h3>
       <div class="item">
-        <div class="item-head"><h4>[Big Four firm], Audit Summer Analyst</h4><span class="when">June to August 2026</span></div>
+        <div class="item-head"><h4>Acclime Corporate Advisory (Hong Kong) Ltd., Corporate Advisory Intern</h4><span class="when">11/2024 – 11/2025</span></div>
         <ul>
-          <li>Built an Excel and Power BI dashboard that cut monthly reporting time by <span class="ph">[X]%</span>.</li>
-          <li>Tested journal entries for <span class="ph">[N]</span> client accounts using data analytics procedures.</li>
+          <li>Supported financial analysis and document preparation for litigation and advisory projects.</li>
+          <li>Conducted research and due diligence to aid in case development and client reporting.</li>
         </ul>
       </div>
       <div class="item">
-        <div class="item-head"><h4>[Local bank], Finance Intern</h4><span class="when">June to August 2025</span></div>
+        <div class="item-head"><h4>China Overseas Land &amp; Investment Ltd, Summer Intern</h4><span class="when">06/2023 – 08/2023</span></div>
         <ul>
-          <li>Reconciled <span class="ph">[N]+</span> loan records and documented exceptions for the credit team.</li>
+          <li>Participated in market research initiatives, gaining insights into real estate market dynamics and trends.</li>
+          <li>Enhanced proficiency in Microsoft applications through the preparation of reports and presentations.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head"><h4>W. Y. Environmental Energy Limited, Accounting Intern</h4><span class="when">Summer</span></div>
+        <ul>
+          <li>Maintained accurate financial records and participated in auditing processes.</li>
+          <li>Cross-referenced recorded information with financial statements.</li>
         </ul>
       </div>
     </section>
@@ -134,40 +142,35 @@
       <h3 class="sec">Projects</h3>
       <div class="cards">
         <article class="card">
-          <h4>Analyzing Congressional Trading</h4>
-          <div class="tags"><span>R</span><span>tidyverse</span><span>ggplot2</span><span>event study</span></div>
-          <p>Do U.S. lawmakers' stock trades earn abnormal returns? I matched disclosed trades to stock returns and measured performance after each trade.</p>
-          <p><strong>Finding:</strong> <span class="ph">[one-sentence result]</span></p>
-          <div class="links"><a href="#">Live report</a><a href="#">Code on GitHub</a></div>
-        </article>
-        <article class="card">
-          <h4>Predicting Loan Default</h4>
-          <div class="tags"><span>R</span><span>glmnet</span><span>random forest</span></div>
-          <p>Which borrowers default? I compared logistic regression and random-forest models on peer-to-peer lending data.</p>
-          <p><strong>Finding:</strong> out-of-sample AUC of <span class="ph">[your result]</span></p>
-          <div class="links"><a href="#">Live report</a><a href="#">Code on GitHub</a></div>
-        </article>
-        <article class="card">
-          <h4>Detecting Earnings Management with Accruals</h4>
-          <div class="tags"><span>R</span><span>panel data</span><span>regression</span></div>
-          <p>Can accruals flag firms that manage earnings? I estimated discretionary accruals for U.S. public firms and studied the outliers.</p>
-          <p><strong>Finding:</strong> <span class="ph">[one-sentence result]</span></p>
-          <div class="links"><a href="#">Live report</a><a href="#">Code on GitHub</a></div>
+          <h4>Board Governance and Earnings Quality</h4>
+          <div class="tags"><span>R</span><span>tidyverse</span><span>WRDS</span><span>panel data</span><span>fixed effects</span></div>
+          <p>Does board structure shape earnings quality and firm performance? Using a BoardEx–Compustat–CRSP panel of U.S. public firms (N ≈ 26,000 firm-years), I test whether board independence, director option pay and board busyness relate to accrual quality, ROA and future abnormal returns.</p>
+          <p><strong>Finding:</strong> Higher board independence is associated with lower accrual magnitude and higher ROA; governance shows only modest return predictability.</p>
+          <div class="links">
+            <a href="https://wonglhv-cloud.github.io/board-governance-earnings-quality/" target="_blank" rel="noopener">Live report</a>
+            <a href="https://github.com/wonglhv-cloud/board-governance-earnings-quality" target="_blank" rel="noopener">Code on GitHub</a>
+          </div>
         </article>
       </div>
     </section>
 
     <!-- 6. Leadership -->
     <section id="leadership">
-      <h3 class="sec">Leadership</h3>
+      <h3 class="sec">Leadership &amp; Activities</h3>
       <div class="item">
-        <div class="item-head"><h4>Vice President, [University society]</h4><span class="when">2025 to 2026</span></div>
+        <div class="item-head"><h4>Student Representative to the Board, Faculty of Business and Economics</h4><span class="when">HKU Business School</span></div>
         <ul>
-          <li>Led a committee of <span class="ph">[N]</span> and organised events for <span class="ph">[N]</span> students.</li>
+          <li>Acted as liaison between faculty and students, communicating student feedback to the Board.</li>
         </ul>
       </div>
       <div class="item">
-        <div class="item-head"><h4>Finalist, [Case competition]</h4><span class="when">2025</span></div>
+        <div class="item-head"><h4>Academic Secretary &amp; Person-In-Charge, Career Explorer 2023</h4><span class="when">12/2022 – 02/2024</span></div>
+        <ul>
+          <li>Organised a career fair with participation from over 15 companies.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head"><h4>Interfaculty Table Tennis Competition, HKU — First Runner-up</h4><span class="when"></span></div>
       </div>
     </section>
 
@@ -175,16 +178,25 @@
     <section id="skills">
       <h3 class="sec">Skills</h3>
       <dl class="skills">
-        <dt>Data &amp; coding</dt><dd>R (tidyverse, ggplot2, R Markdown), SQL, Python (basic), Git/GitHub</dd>
-        <dt>Tools</dt><dd>Excel (pivot tables, Power Query), Power BI</dd>
-        <dt>Languages</dt><dd>English, Cantonese, Mandarin</dd>
+        <dt>Financial modelling</dt><dd>DCF, 3-statement modelling, sensitivity analysis, LBO valuation, M&amp;A modelling</dd>
+        <dt>Data &amp; tools</dt><dd>Bloomberg Terminal, Excel (VBA), RStudio, Python, Power BI</dd>
+        <dt>Languages</dt><dd>Cantonese (native), English (fluent), Mandarin (fluent)</dd>
       </dl>
+      <h3 class="sec" style="margin-top:22px">Certifications</h3>
+      <ul style="margin:0;padding-left:20px;font-size:15px">
+        <li>CFA Program Level I — passed (2026)</li>
+        <li>FMVA (Financial Modelling &amp; Valuation Analyst), CFI — in progress</li>
+        <li>Finance Bootcamp, Training The Street, Inc. (2026)</li>
+        <li>Bloomberg Lab Training Workshop, HKU Business School (2026)</li>
+        <li>Excel Skills for Business: Intermediate II, Coursera (2025)</li>
+        <li>HSBC Global Banking &amp; Markets Job Simulation, Forage (2025)</li>
+      </ul>
     </section>
 
     <!-- 8. Contact -->
     <section id="contact">
       <h3 class="sec">Contact</h3>
-      <p>I'm looking for graduate roles starting in 2027. The fastest way to reach me is by email: <a href="#">name@example.com</a></p>
+      <p>I'm looking for graduate roles starting in 2027. The fastest way to reach me is by email: <a href="mailto:wonglhv@gmail.com">wonglhv@gmail.com</a></p>
     </section>
   </main>
 </div>
